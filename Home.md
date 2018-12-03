@@ -20,7 +20,7 @@ Getting Started
 
 **More Info**
 
- - [Report a bug or ask a question](https://github.com/Microsoft/XamlBehaviors/issues)
+ - [Report a bug or ask a question](https://github.com/Microsoft/XamlBehaviorsWpf/issues)
  - [Contribute](https://github.com/Microsoft/XamlBehaviors/wiki/Contribute-to-XAML-Behaviors)
  - [License](http://opensource.org/licenses/MIT)
 
@@ -53,13 +53,13 @@ Building Behaviors from Source
 **Clone the Repository**
 
 -Go to 'View' -> 'Team Explorer' -> 'Local Git Repositories' -> 'Clone'
--Add the XAML Behaviors repository URL (https://github.com/Microsoft/XamlBehaviors) and hit 'Clone'
- 
+-Add the XAML Behaviors repository URL (https://github.com/Microsoft/XamlBehaviorsWpf) and hit 'Clone'
 
 **Build and Create Managed XAML Behaviors NuGet**
  
- - Open the "BehaviorsSDKManaged.sln" solution in Visual Studio
- - Change Build Configuration to Release
- - Build [Ctrl + B]
- - Install the latest NuGet command-line tool by running **scripts/download-nuget.cmd**
- - Run **scripts/CreateManagedNuGet.cmd** 
+ - Open a Visual Studio developer command prompt
+ - Navigate to the Xaml Behaviors for Wpf repository
+ - Run msbuild src\Microsoft.Xaml.Behaviors\Microsoft.Xaml.Behaviors.csproj /t:Pack
+
+**Contributing**
+This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
