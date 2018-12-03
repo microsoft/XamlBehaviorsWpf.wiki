@@ -19,13 +19,14 @@ Using this Behavior allows the specified `MethodName` to be called on `TargetObj
 ```cs
 public int Count { get; set; }
 
+public event PropertyChangedEventHandler PropertyChanged;
+
 public void IncrementCount()
 {
   Count++;
   OnPropertyChanged(nameof(Count));
 }
 
-public event PropertyChangedEventHandler PropertyChanged;
 private void OnPropertyChanged(string propertyName)
 {
   PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
