@@ -50,8 +50,8 @@ Building Behaviors from Source
 
 **Clone the Repository**
 
--Go to 'View' -> 'Team Explorer' -> 'Local Git Repositories' -> 'Clone'
--Add the XAML Behaviors repository URL (https://github.com/Microsoft/XamlBehaviorsWpf) and hit 'Clone'
+ - Go to 'View' -> 'Team Explorer' -> 'Local Git Repositories' -> 'Clone'
+ - Add the XAML Behaviors repository URL (https://github.com/Microsoft/XamlBehaviorsWpf) and hit 'Clone'
 
 **Build and Create Managed XAML Behaviors NuGet**
  
