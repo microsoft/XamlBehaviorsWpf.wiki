@@ -15,7 +15,7 @@ Using this Behavior allows the specified `MethodName` to be called on `TargetObj
 </Button>
 ```
 
-### C&#35
+### C&#35;
 ```cs
 public int Count { get; set; }
 
