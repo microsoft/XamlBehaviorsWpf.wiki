@@ -1,6 +1,6 @@
 * Introduction
 * Behaviors Reference
-  * CallMethodAction
+  * [CallMethodAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/CallMethodAction)
   * ChangePropertyAction
   * ConditionBehavior
   * ControlStoryboardAction
