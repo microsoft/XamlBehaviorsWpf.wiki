@@ -4,7 +4,7 @@
   * [ChangePropertyAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ChangePropertyAction)
   * [ConditionBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ConditionBehavior)
   * [ControlStoryboardAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ControlStoryboardAction)
-  * DataStateBehavior
+  * [DataStateBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/DataStateBehavior)
   * FluidMoveBehavior
   * FluidMoveSetTagBehavior
   * GoToStateAction
