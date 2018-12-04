@@ -5,7 +5,7 @@
   * [ConditionBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ConditionBehavior)
   * [ControlStoryboardAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ControlStoryboardAction)
   * [DataStateBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/DataStateBehavior)
-  * FluidMoveBehavior
+  * [FluidMoveBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/FluidMoveBehavior)
   * FluidMoveSetTagBehavior
   * GoToStateAction
   * InvokeCommandAction
