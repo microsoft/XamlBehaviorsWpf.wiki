@@ -10,7 +10,7 @@
   * [GoToStateAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/GoToStateAction)
   * [InvokeCommandAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/InvokeCommandAction)
   * [LaunchUriOrFileAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/LaunchUriOrFileAction)
-  * MouseDragElementBehavior
+  * [MouseDragElementBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/MouseDragElementBehavior)
   * PlaySoundAction
   * RemoveElementAction
   * RemoveItemInListBoxAction
