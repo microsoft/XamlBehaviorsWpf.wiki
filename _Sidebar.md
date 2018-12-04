@@ -11,7 +11,7 @@
   * [InvokeCommandAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/InvokeCommandAction)
   * [LaunchUriOrFileAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/LaunchUriOrFileAction)
   * [MouseDragElementBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/MouseDragElementBehavior)
-  * PlaySoundAction
+  * [PlaySoundAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/PlaySoundAction)
   * RemoveElementAction
   * RemoveItemInListBoxAction
   * SetDataStoreValueAction
