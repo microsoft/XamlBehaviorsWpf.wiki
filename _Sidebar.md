@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki)
 * Behaviors Reference
   * [CallMethodAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/CallMethodAction)
   * [ChangePropertyAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ChangePropertyAction)
