@@ -1,0 +1,1 @@
+FluidMoveSetTagBehavior is similar to [FluidMoveBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/FluidMoveBehavior) where the starting location is set based on some other item.
