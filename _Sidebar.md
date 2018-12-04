@@ -13,5 +13,5 @@
   * [MouseDragElementBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/MouseDragElementBehavior)
   * [PlaySoundAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/PlaySoundAction)
   * [RemoveElementAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/RemoveElementAction)
-  * SetDataStoreValueAction
+  * [SetDataStoreValueAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/SetDataStoreValueAction)
   * TranslateZoomRotateBehavior
