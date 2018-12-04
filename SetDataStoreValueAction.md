@@ -1,0 +1,1 @@
+SetDataStoreValueAction functions identically to [ChangePropertyAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/ChangePropertyAction) except that it is triggered when the data store picker is loaded.
