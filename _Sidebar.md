@@ -9,7 +9,7 @@
   * [FluidMoveSetTagBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/FluidMoveSetTagBehavior)
   * [GoToStateAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/GoToStateAction)
   * [InvokeCommandAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/InvokeCommandAction)
-  * LaunchUriOrFileAction
+  * [LaunchUriOrFileAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/LaunchUriOrFileAction)
   * MouseDragElementBehavior
   * PlaySoundAction
   * RemoveElementAction
