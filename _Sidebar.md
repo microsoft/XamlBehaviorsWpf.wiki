@@ -12,7 +12,7 @@
   * [LaunchUriOrFileAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/LaunchUriOrFileAction)
   * [MouseDragElementBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/MouseDragElementBehavior)
   * [PlaySoundAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/PlaySoundAction)
-  * RemoveElementAction
+  * [RemoveElementAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/RemoveElementAction)
   * RemoveItemInListBoxAction
   * SetDataStoreValueAction
   * TranslateZoomRotateBehavior
