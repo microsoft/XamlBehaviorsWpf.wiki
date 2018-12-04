@@ -7,7 +7,7 @@
  * [DataStateBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/DataStateBehavior)
  * [FluidMoveBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/FluidMoveBehavior)
  * [FluidMoveSetTagBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/FluidMoveSetTagBehavior)
- * GoToStateAction
+ * [GoToStateAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/GoToStateAction)
  * InvokeCommandAction
  * LaunchUriOrFileAction
  * MouseDragElementBehavior
