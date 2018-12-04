@@ -14,4 +14,4 @@
   * [PlaySoundAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/PlaySoundAction)
   * [RemoveElementAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/RemoveElementAction)
   * [SetDataStoreValueAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/SetDataStoreValueAction)
-  * TranslateZoomRotateBehavior
+  * [TranslateZoomRotateBehavior](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/TranslateZoomRotateBehavior)
