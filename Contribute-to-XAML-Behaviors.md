@@ -2,7 +2,7 @@ Thanks for your interest in contributing to the XAML Behaviors open source proje
 
 ## How to contribute
 1. Read about our [Roadmap and Policies](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/Roadmap-and-Philosophy) to learn what kind of contributions we are looking for.
-1. Brush up on some of our coding standards and other [Contributing Guidelines](https://github.com/Microsoft/XamlBehaviors/wiki/Contributing-Guidelines). 
+1. Brush up on some of our coding standards and other [Contributing Guidelines](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/Contributing-Guidelines). 
 1. Create a new Branch or Fork the repository.
 1. Add and verify your content!
 1. Submit a pull request to the master repository.
