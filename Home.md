@@ -26,17 +26,20 @@ Code Example
 ------------
 For an example of using Behaviors in an application, here is a snippet of XAML:
 ```xml
-<Button>
-    <Interactivity:Interaction.Behaviors>
-        <Core:EventTriggerBehavior EventName="Click">
-            <Core:ChangePropertyAction PropertyName="Background">
-                <Core:ChangePropertyAction.Value>
+<Rectangle Fill="Blue"
+           Width="100"
+           Height="100"
+           xmlns:behaviors="http://schemas.microsoft.com/xaml/behaviors">
+    <behaviors:Interaction.Triggers>
+        <behaviors:EventTrigger EventName="MouseLeftButtonDown">
+            <behaviors:ChangePropertyAction PropertyName="Fill">
+                <behaviors:ChangePropertyAction.Value>
                     <SolidColorBrush Color="Red"/>
-                </Core:ChangePropertyAction.Value>
-            </Core:ChangePropertyAction>
-        </Core:EventTriggerBehavior>
-    </Interactivity:Interaction.Behaviors>
-</Button>
+                </behaviors:ChangePropertyAction.Value>
+            </behaviors:ChangePropertyAction>
+        </behaviors:EventTrigger>
+    </behaviors:Interaction.Triggers>
+</Rectangle>
 ```
 Using Behaviors SDK
 -------------------
