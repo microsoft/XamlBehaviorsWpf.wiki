@@ -19,7 +19,7 @@ Getting Started
 **More Info**
 
  - [Report a bug or ask a question](https://github.com/Microsoft/XamlBehaviorsWpf/issues)
- - [Contribute](https://github.com/Microsoft/XamlBehaviors/wiki/Contribute-to-XAML-Behaviors)
+ - [Contribute](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/Contribute-to-XAML-Behaviors)
  - [License](http://opensource.org/licenses/MIT)
 
 Code Example
@@ -40,7 +40,7 @@ For an example of using Behaviors in an application, here is a snippet of XAML:
 ```
 Using Behaviors SDK
 -------------------
-The [documentation](https://github.com/Microsoft/XamlBehaviors/wiki) explains how to install Visual Studio, add the XAML Behaviors NuGet package to your project, and get started using the API.
+The [documentation](https://github.com/Microsoft/XamlBehaviorsWpf/wiki) explains how to install Visual Studio, add the XAML Behaviors NuGet package to your project, and get started using the API.
 
 Building Behaviors from Source
 ------------------------------
