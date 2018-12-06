@@ -4,9 +4,9 @@ We are working with a committee of Microsoft MVP leaders to guide the Behaviors 
 
 ## Our team of MVP leaders includes:
 * Brian Lagunas ([@brianlagunas](https://twitter.com/brianlagunas))
-* Pedro Lamas ([@pedrolamas](https://twitter.com/pedrolama))
-* Nigel Sampson ([@nigelsampson](https://twitter.com/nigelsampson))
 * Fons Sonnemans ([@fonssonnemans](https://twitter.com/fonssonnemans))
+* Nigel Sampson ([@nigelsampson](https://twitter.com/nigelsampson))
+* Pedro Lamas ([@pedrolamas](https://twitter.com/pedrolama))
 
 ***
 
