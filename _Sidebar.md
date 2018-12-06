@@ -1,7 +1,6 @@
 * [Introduction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki)
 * Contribution
   * [[Roadmap and Philosophy]]
-  * [[Localization]]
   * [[About the Team]]
 * Behaviors Reference
   * [CallMethodAction](https://github.com/Microsoft/XamlBehaviorsWpf/wiki/CallMethodAction)
