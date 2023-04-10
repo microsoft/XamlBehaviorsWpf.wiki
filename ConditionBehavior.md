@@ -6,17 +6,17 @@ This behavior blocks an action from occurring if the specified `Condition` retur
 ### XAML
 ```xml
 <Button x:Name="Button">
-  <b:Interaction.Triggers>
-    <b:EventTrigger EventName="Click" SourceObject="{Binding ElementName=Button}">
-      <b:Interaction.Behaviors>
-        <b:ConditionBehavior>
-          <b:ConditionalExpression>
-            <b:ComparisonCondition LeftOperand="{Binding Path=Items.Count, ElementName=TabControl}" RightOperand="0" />
-          </b:ConditionalExpression>
-        </b:ConditionBehavior>
-      </b:Interaction.Behaviors>
-      <b:ChangePropertyAction TargetObject="{Binding ElementName=DataTriggerRectangle}" PropertyName="Fill" Value="LightYellow"/>
-    </b:EventTrigger>
-  </b:Interaction.Triggers>
+    <Behaviors:Interaction.Triggers>
+        <Behaviors:EventTrigger EventName="Click" SourceObject="{Binding ElementName=Button}">
+            <Behaviors:Interaction.Behaviors>
+                <Behaviors:ConditionBehavior>
+                    <Behaviors:ConditionalExpression>
+                        <Behaviors:ComparisonCondition LeftOperand="{Binding Path=Items.Count, ElementName=TabControl}" RightOperand="0" />
+                    </Behaviors:ConditionalExpression>
+                </Behaviors:ConditionBehavior>
+            </Behaviors:Interaction.Behaviors>
+            <Behaviors:ChangePropertyAction TargetObject="{Binding ElementName=DataTriggerRectangle}" PropertyName="Fill" Value="LightYellow"/>
+        </Behaviors:EventTrigger>
+    </Behaviors:Interaction.Triggers>
 </Button>
 ```
