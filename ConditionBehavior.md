@@ -6,8 +6,8 @@ This behavior blocks an action from occurring if the specified `Condition` retur
 ### XAML
 ```xml
 <Button x:Name="Button">
-  <Behaviors:Interaction.Triggers>
-    <Behaviors:EventTrigger EventName="Click" SourceObject="{Binding ElementName=Button}">
+  <b:Interaction.Triggers>
+    <b:EventTrigger EventName="Click" SourceObject="{Binding ElementName=Button}">
       <b:Interaction.Behaviors>
         <b:ConditionBehavior>
           <b:ConditionalExpression>
@@ -15,8 +15,8 @@ This behavior blocks an action from occurring if the specified `Condition` retur
           </b:ConditionalExpression>
         </b:ConditionBehavior>
       </b:Interaction.Behaviors>
-      <Behaviors:ChangePropertyAction TargetObject="{Binding ElementName=DataTriggerRectangle}" PropertyName="Fill" Value="LightYellow"/>
-    </Behaviors:EventTrigger>
-  </Behaviors:Interaction.Triggers>
+      <b:ChangePropertyAction TargetObject="{Binding ElementName=DataTriggerRectangle}" PropertyName="Fill" Value="LightYellow"/>
+    </b:EventTrigger>
+  </b:Interaction.Triggers>
 </Button>
 ```
